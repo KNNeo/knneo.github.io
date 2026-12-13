@@ -297,7 +297,6 @@ function renderMenu() {
 	title.addEventListener('click', function() {
         setInput('playlistTitle');
     });
-	title.addEventListener('contextmenu', startup);
 	
 	menuDiv.appendChild(title);
 	
