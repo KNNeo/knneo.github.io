@@ -5,7 +5,7 @@ const config = {
 		end: 2026
 	},
 	season: {
-		current: 'Spring',
+		current: 'Autumn',
 		max: 7,
 		list: [
 			{ title: 'Winter', altTitle: '' },

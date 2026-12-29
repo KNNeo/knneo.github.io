@@ -4,7 +4,7 @@ let isSortByGenreCountAsc;
 let startYear = 2008;
 let startSeason = 'Autumn';
 let currentYear = 2026;
-let currentSeason = 'Spring';
+let currentSeason = 'Autumn';
 let endYear = 2026;
 let seasons = ['', 'Winter', 'Spring', 'Summer', 'Autumn'];
 let seasonArray = new Array();
