@@ -131,6 +131,10 @@ a:hover {
     cursor: pointer;
 }
 
+.box:has(.thumbnail.hidden) {
+    background-color: var(--accent);
+}
+
 .yt-video {
     border: 0;
     width: 320px;

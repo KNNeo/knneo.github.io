@@ -439,8 +439,12 @@ function renderList() {
 				thumbnail.title = v.video.title;
 				thumbnail.addEventListener('click', function() {
 					// kill youtube videos playing
-					for (let video of document.querySelectorAll('.yt-video'))
+					for (let video of document.querySelectorAll('.yt-video')) {
 						video.contentWindow.postMessage('{"event":"command","func":"stopVideo","args":""}', '*');
+						video.classList.add('hidden');
+						if(video.closest('.box'))
+							video.closest('.box').querySelector('.thumbnail').classList.remove('hidden');
+					}
 					let content = v.video.url;
 					let id = content.substring(content.indexOf('?v=') + 3);
 					let frame = document.createElement('iframe');
