@@ -21,15 +21,10 @@ html {
 	color: var(--foreground);
 }
 
-.title {
-	display: inline-block;
-    margin: 0;
-}
-
+.title,
 .subtitle {
 	display: inline-block;
 	margin: 0;
-	margin-bottom: 20px;
 }
 
 .list {
@@ -67,11 +62,17 @@ html {
 .year:hover {
 	font-weight: bold;
 	color: var(--accent);
+	font-size: 1.5em;
 }
 
 .year.selected {
 	font-weight: bold;
 	color: var(--primary);
+	font-size: 1.5em;
+}
+
+:has(.year:not(.selected):hover) .year.selected {
+	font-size: 100%;
 }
 
 .player,
