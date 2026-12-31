@@ -438,6 +438,9 @@ function renderList() {
 				thumbnail.setAttribute('data-image', v.video.thumbnail);
 				thumbnail.title = v.video.title;
 				thumbnail.addEventListener('click', function() {
+					// kill youtube videos playing
+					for (let video of document.querySelectorAll('.yt-video'))
+						video.contentWindow.postMessage('{"event":"command","func":"stopVideo","args":""}', '*');
 					let content = v.video.url;
 					let id = content.substring(content.indexOf('?v=') + 3);
 					let frame = document.createElement('iframe');
