@@ -1,11 +1,34 @@
 //timestamp display for audio player
-let tableID = '2025';
+let tableID = '2026';
 let playerID = tableID + 'Player';
 let domain = 'https://res.cloudinary.com/klassicnote/video/upload/audio/';
 let timer = null;
 let timestamps = new Array();
 //title_string,table_row,time_in_seconds,rank_till_time
 //for ranks with more than 1 result, order is same as order of push not table_row
+timestamps.push(['2026', 1,1011,1,'Trooper Salute','Tomodachi ga Imashita']);
+timestamps.push(['2026', 2, 963,2,'Ryokuoushoku Shakai','TABOO']);
+timestamps.push(['2026', 3, 914,3,'Yabai T-Shirts Yasan','Algorithm no Inu']);
+timestamps.push(['2026', 4, 865,4,'yorushika','Abuku']);
+timestamps.push(['2026', 5, 820,5,'Hata Motohiro','Hitohira']);
+timestamps.push(['2026', 6, 726,6,'Negishiotondon','Natsu no Maboroshi']);
+timestamps.push(['2026', 7, 773,6,'Minase Inori','Summer Challenger']);
+timestamps.push(['2026', 8, 673,7,'Takeuchi Anna','adabana midnight']);
+timestamps.push(['2026', 9, 629,8,'Soko ni Naru','Toumei']);
+timestamps.push(['2026',10, 580,9,'Chilli Beans.','Feel like slowing down feat. WurtS, Deu, Ito, Takeuchi']);
+timestamps.push(['2026',11, 534,10,'jo0ji','I-BULL']);
+timestamps.push(['2026',12, 488,11,'Otoda Masanori','back shot']);
+timestamps.push(['2026',13, 441,12,'Chilli Beans.','breath']);
+timestamps.push(['2026',14, 395,13,'Furui Riho','Hard Mode']);
+timestamps.push(['2026',15, 343,14,'Sakurai Yui','My Telepathy! Watashi no Atsui Kousen']);
+timestamps.push(['2026',16, 291,15,'ClariS','Revive']);
+timestamps.push(['2026',17, 246,16,'Kami wa Saikoro wo Furanai','Lovey Dovey']);
+timestamps.push(['2026',18, 195,17,'Retroriron','AMANO-JAKU']);
+timestamps.push(['2026',19, 102,18,'Natsukawa Shiina','SCORE CRACKER']);
+timestamps.push(['2026',20, 152,18,'DayRe:','Natsu, Koe ni Naru']);
+timestamps.push(['2026',21,  52,19,'Penthouse','Ichi Ni San']);
+timestamps.push(['2026',22,   0,20,'Hashimoto Eriko','Over Life']);
+
 timestamps.push(['2025', 1,944, 1,'Furui Riho','Hello']);
 timestamps.push(['2025', 2,895, 2,'otoha','no man’s world']);
 timestamps.push(['2025', 3,850, 3,'eill','ACTION']);
